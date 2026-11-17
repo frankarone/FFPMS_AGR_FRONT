@@ -72,6 +72,7 @@ export interface ItemPlantilla {
   apellidos: string;
   areaId: number;
   area: string;
+  fueraPlanilla?: boolean; // CESADO en Registro Personal (viene con pago fuera de planilla)
 }
 
 // Plantilla permanente de una nave (se conserva día a día)

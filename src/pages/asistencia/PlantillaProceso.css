@@ -221,3 +221,18 @@
   background: #ffcdd2;
   color: #c62828;
 }
+
+/* --- personal cesado (pago fuera de planilla) --- */
+.plan-fuera { color: #bf360c; font-size: 13px; font-weight: 600; }
+
+.plan-tag-fuera {
+  display: block;
+  width: fit-content;
+  margin-top: 2px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #bf360c;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}

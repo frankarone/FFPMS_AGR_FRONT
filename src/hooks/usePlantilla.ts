@@ -64,7 +64,7 @@ export function usePlantilla() {
     const p = await buscarPersonalPorDni(dni);
     if (!p) { setError('DNI no registrado en Registro Personal'); return; }
     const nombre = nombreCompleto(p);
-    if (!p.activo) { setError(`${nombre} está CESADO. No se puede agregar a la plantilla.`); return; }
+        if (!p.activo && !window.confirm(`${nombre} está CESADO (fuera de planilla).\n\n¿Agregarlo igual?`)) return;
 
     const area = areas.find((a) => a.id === areaId);
     if (!area) { setError('Selecciona el área'); return; }

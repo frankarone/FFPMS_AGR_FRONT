@@ -53,7 +53,10 @@ function TarjetaAreaPlantilla({ area, items, guardada, estimado, onGuardar, onEd
       <ul className="plan-lista">
         {items.map((i) => (
           <li key={i.personalId}>
-            <span><small>{i.dni}</small>{i.apellidos} {i.nombres}</span>
+            <span>
+              <small>{i.dni}</small>{i.apellidos} {i.nombres}
+              {i.fueraPlanilla && <span className="plan-tag-fuera">FUERA DE PLANILLA</span>}
+            </span>
             {!guardada && (
               <button className="plan-btn-quitar" title="Quitar de la plantilla" onClick={() => onQuitar(i)}>X</button>
             )}

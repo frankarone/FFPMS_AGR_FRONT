@@ -131,7 +131,7 @@ export function useAsistenciaAgr() {
     // No está en esta nave → ofrecer moverlo
     const p = (await buscarPersonal(valor)).find((x) => x.dni === valor);
     if (!p) { setError(`DNI ${valor} no registrado en Registro Personal`); return; }
-    if (!p.activo) { setError(`${nombreDe(p)} está CESADO.`); return; }
+        if (!p.activo && !window.confirm(`${nombreDe(p)} está CESADO (fuera de planilla).\n\n¿Agregarlo igual?`)) return;
     abrirMover(p, await ubicacionHoy(fecha, p.personalId), null);
   };
 
@@ -182,12 +182,7 @@ export function useAsistenciaAgr() {
 
   const elegirReemplazo = async (p: PersonaAsistencia) => {
     setErrorModal('');
-    if (!p.activo) {
-      setElegido(null);
-      setUbicacion(null);
-      setErrorModal(`${nombreDe(p)} está CESADO. Elige a otra persona.`);
-      return;
-    }
+        if (!p.activo && !window.confirm(`${nombreDe(p)} está CESADO (fuera de planilla).\n\n¿Usarlo igual como reemplazo?`)) return;
     const donde = await ubicacionHoy(fecha, p.personalId);
     if (donde?.estado === 'AUSENTE') {
       setElegido(null);

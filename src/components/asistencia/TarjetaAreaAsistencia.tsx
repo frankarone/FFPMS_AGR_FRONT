@@ -38,6 +38,7 @@ function TarjetaAreaAsistencia({ area, items, presentes, puestos, libres, guarda
                   <div className="agr-etiquetas">
                     {i.servis && <span className="agr-tag agr-tag-servis">SERVIS</span>}
                     {i.esReemplazo && <span className="agr-tag agr-tag-reemplazo">REEMPLAZO</span>}
+                    {i.fueraPlanilla && <span className="agr-tag agr-tag-fuera">FUERA DE PLANILLA</span>}
                     {i.movidoDe && <span className="agr-tag agr-tag-movido">DE {i.movidoDe}</span>}
                     {i.estado === 'AUSENTE' && <span className="agr-tag agr-tag-ausente">{i.motivo}</span>}
                   </div>

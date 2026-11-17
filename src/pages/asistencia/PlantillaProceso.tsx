@@ -48,9 +48,9 @@ function PlantillaProceso() {
             {dniCompleto && (persona ? (
               persona.activo
                 ? <span className="plan-ok">✓ {persona.apellidos} {persona.nombres}</span>
-                : <span className="plan-cesado">✗ CESADO – {persona.apellidos} {persona.nombres}</span>
+                : <span className="plan-fuera">FUERA DE PLANILLA (cesado) – {persona.apellidos} {persona.nombres}</span>
             ) : (
-              <span className="plan-cesado">✗ DNI no registrado</span>
+              <span className="plan-cesado">X DNI no registrado</span>
             ))}
           </div>
 

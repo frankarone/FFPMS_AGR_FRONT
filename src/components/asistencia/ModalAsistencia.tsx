@@ -86,7 +86,7 @@ function ModalAsistencia({ a }: { a: Asis }) {
                     onClick={() => a.elegirReemplazo(p)}
                   >
                     <span><small>{p.dni}</small>{p.apellidos} {p.nombres}</span>
-                    {!p.activo && <span className="agr-tag agr-tag-ausente">CESADO</span>}
+                        {!p.activo && <span className="agr-tag agr-tag-fuera">CESADO · FUERA DE PLANILLA</span>}
                   </li>
                 ))}
               </ul>
