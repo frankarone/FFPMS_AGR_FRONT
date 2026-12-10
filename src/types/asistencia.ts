@@ -126,7 +126,8 @@ export interface UbicacionHoy extends Asignacion {
 // ---- VER ASISTENCIA (reporte por nave y día) ----
 export interface ReportePersona {
   dni: string;
-  nombre: string;
+  apellidos: string;
+  nombres: string;
   area: string;
   estado: EstadoAsistencia;
   observacion: string;
