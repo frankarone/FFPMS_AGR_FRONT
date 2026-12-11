@@ -17,6 +17,7 @@ import ReportePersonal from '../pages/reporte-personal/ReportePersonal';
 import BancosPage from '../pages/mantenimiento/BancosPage';
 import ImportarPersonal from '../pages/importar-personal/ImportarPersonal';
 import type { Usuario } from '../types/auth';
+import AjusteSobrepeso from '../pages/sobrepeso/AjusteSobrepeso';
 
 interface Props {
   usuario: Usuario;
@@ -43,6 +44,7 @@ function AppRoutes({ usuario, onLogout }: Props) {
         <Route path="/reporte-personal" element={<ReportePersonal />} />
         <Route path="/bancos" element={<BancosPage />} />
         <Route path="/importar-personal" element={<ImportarPersonal />} />
+        <Route path="/sobrepeso" element={<AjusteSobrepeso />} />
       </Route>
     </Routes>
   );
