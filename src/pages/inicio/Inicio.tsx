@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import type { ReactNode } from 'react';
 import { FaChartBar, FaQrcode, FaUsers, FaFileInvoiceDollar, FaClipboardList, FaFilePdf, FaClipboardCheck,
-         FaBriefcase, FaBuilding, FaUserTag, FaFlag, FaGraduationCap, FaUniversity, FaFileExcel } from 'react-icons/fa';
+         FaBriefcase, FaBuilding, FaUserTag, FaFlag, FaGraduationCap, FaUniversity, FaFileExcel, FaUserCheck, 
+         FaIndustry, FaLayerGroup, FaBalanceScale, FaBoxes} from 'react-icons/fa';
 import type { Usuario } from '../../types/auth';
 import './Inicio.css';
 
@@ -22,7 +23,9 @@ const modulos: Modulo[] = [
   { nombre: 'PALLET - QR',        ruta: '/qr',            grupo: 'operaciones', icono: <FaQrcode className="modulo-icono" />,            roles: ['Admin', 'Sistema', 'Paletizado', 'Etiquetas'] },
   { nombre: 'ESTADO DE ORDEN',    ruta: '/estado-orden',  grupo: 'operaciones', icono: <FaFileInvoiceDollar className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Gerencia', 'Planeamiento', 'Contabilidad'] },
   { nombre: 'REGISTRO PERSONAL',  ruta: '/registro',      grupo: 'operaciones', icono: <FaUsers className="modulo-icono" />,             roles: ['Admin', 'Sistema', 'Recursos Humanos', 'Contabilidad'] },
-
+  { nombre: 'AJUSTE DE SOBREPESO', ruta: '/sobrepeso',    grupo: 'operaciones', icono: <FaBalanceScale className="modulo-icono" />,      roles: ['Admin', 'Sistema', 'Planeamiento'] },
+  { nombre: 'PRE-PACKING',        ruta: '/pre-packing',   grupo: 'operaciones', icono: <FaBoxes className="modulo-icono" />,             roles: ['Admin', 'Sistema', 'Planeamiento', 'Proceso'] },
+  
   // --- REPORTES ---
   { nombre: 'REPORTE ORDEN DE COMPRA', ruta: '/reporte-orden',      grupo: 'reportes', icono: <FaFilePdf className="modulo-icono" />,        roles: ['Admin', 'Sistema', 'Gerencia', 'Contabilidad'] },
   { nombre: 'REPORTE VALE CONSUMO',    ruta: '/reporte-vale',       grupo: 'reportes', icono: <FaClipboardCheck className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Almacen', 'Gerencia', 'Contabilidad'] },
@@ -39,7 +42,10 @@ const modulos: Modulo[] = [
   { nombre: 'TIPO DE PERSONAL',    ruta: '/tipos-personal',     grupo: 'mantenimiento', icono: <FaUserTag className="modulo-icono" />,       roles: ['Admin', 'Sistema', 'Recursos Humanos'] },
   { nombre: 'NACIONALIDADES',      ruta: '/nacionalidades',     grupo: 'mantenimiento', icono: <FaFlag className="modulo-icono" />,          roles: ['Admin', 'Sistema', 'Recursos Humanos'] },
   { nombre: 'GRADO INSTRUCCIÓN',   ruta: '/grados-instruccion', grupo: 'mantenimiento', icono: <FaGraduationCap className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Recursos Humanos'] },
-  { nombre: 'BANCOS', ruta: '/bancos', grupo: 'mantenimiento', icono: <FaUniversity className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Recursos Humanos'] },
+  { nombre: 'BANCOS',              ruta: '/bancos',             grupo: 'mantenimiento', icono: <FaUniversity className="modulo-icono" />,    roles: ['Admin', 'Sistema', 'Recursos Humanos'] },
+  { nombre: 'NAVES DE PROCESO',    ruta: '/naves-proceso',      grupo: 'mantenimiento', icono: <FaIndustry className="modulo-icono" />,      roles: ['Admin', 'Sistema', 'Recursos Humanos', 'Proceso', 'Planeamiento'] },
+  { nombre: 'ÁREAS DE PROCESO',    ruta: '/areas-proceso',      grupo: 'mantenimiento', icono: <FaLayerGroup className="modulo-icono" />,    roles: ['Admin', 'Sistema', 'Recursos Humanos', 'Proceso', 'Planeamiento'] },
+  { nombre: 'ASISTENCIA PROCESO',  ruta: '/asistencia',         grupo: 'operaciones',   icono: <FaUserCheck className="modulo-icono" />,     roles: ['Admin', 'Sistema', 'Recursos Humanos', 'Proceso', 'Planeamiento'] },
 
 ];
 

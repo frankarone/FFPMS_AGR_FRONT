@@ -314,6 +314,14 @@
     z-index: 1000;
 }
 
+.modal-fondo-cerrar {
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    border: none;
+    cursor: default;
+}
+
 .modal-caja {
     background: #fff;
     border-radius: 12px;
@@ -323,6 +331,7 @@
     max-height: 85vh;
     overflow: auto;
     position: relative;
+    z-index: 1;
 }
 
 .modal-caja h3 {

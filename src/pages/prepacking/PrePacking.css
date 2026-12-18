@@ -1,0 +1,378 @@
+.pp-contenedor {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pp-card {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pp-header {
+  background: #e9e9e9;
+  border-bottom: 1px solid #ccc;
+  padding: 14px;
+  text-align: center;
+}
+.pp-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.pp-cuerpo {
+  padding: 16px;
+}
+
+.pp-tipofruta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+.pp-tipofruta select {
+  min-width: 180px;
+  padding: 7px 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.pp-buscador {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.pp-filtros {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px 12px;
+  min-width: 0;
+}
+
+.pp-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pp-campo > span {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+.pp-campo select,
+.pp-campo input {
+  padding: 7px 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pp-boton-buscar {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0 22px;
+  min-width: 120px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.pp-boton-buscar:hover {
+  background: #1b5e20;
+}
+
+@media (max-width: 800px) {
+  .pp-buscador {
+    grid-template-columns: 1fr;
+  }
+  .pp-filtros {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pp-boton-buscar {
+    padding: 12px;
+  }
+}
+
+/* ===== Cabecera Pre-Packing ===== */
+.pp-cabecera {
+  margin-top: 20px;
+}
+
+.pp-guardar-wrap {
+  text-align: center;
+  margin-bottom: 16px;
+}
+.pp-guardar-psp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #1565c0;
+  color: #ededed;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 28px;
+  min-width: 300px;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pp-guardar-pp:hover {
+  background: #0d47a1;
+}
+.pp-guardar-pp:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pp-fila {
+  display: grid;
+  gap: 14px 16px;
+  margin-bottom: 14px;
+}
+.pp-fila-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pp-fila-totales {
+  grid-template-columns: repeat(3, 160px);
+}
+
+.pp-hcampo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pp-hcampo > span {
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+.pp-hcampo input,
+.pp-hcampo select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* campos requeridos (barra roja, como el sistema antiguo) */
+.pp-h-req {
+  border-left: 3px solid #c62828;
+}
+
+/* campos deshabilitados (gris) */
+.pp-h-disabled {
+  background: #e9e9e9;
+  border-left: 3px solid #2e7d32;
+  color: #555;
+}
+
+@media (max-width: 800px) {
+  .pp-fila-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pp-fila-totales {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===== Bloque de pallets ===== */
+.pp-pallets {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.pp-pallets-origen {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  padding: 8px;
+  background: #fafafa;
+}
+.pp-pallets-buscar {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.pp-pallets-lista {
+  max-height: 420px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pp-vacio {
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+}
+
+.pp-card-pallet {
+  background: #a9e5b8;
+  border: 1px solid #2e7d32;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1b5e20;
+  cursor: grab;
+}
+.pp-card-num {
+  margin-top: 2px;
+}
+.pp-info {
+  vertical-align: middle;
+}
+
+.pp-pallets-destino {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.pp-destino-head {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  background: #f0f0f0;
+  font-weight: 700;
+  border-bottom: 1px solid #ddd;
+}
+.pp-destino-head span {
+  padding: 10px;
+  text-align: center;
+}
+.pp-pos-fila {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  border-bottom: 1px solid #eee;
+  min-height: 70px;
+}
+.pp-pos-num {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 4px;
+  font-size: 12px;
+  background: #fafafa;
+}
+.pp-pos-num button {
+  background: #2f6fb0;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 4px 7px;
+  cursor: pointer;
+  display: flex;
+}
+.pp-pos-num button:hover {
+  background: #255a90;
+}
+
+.pp-pos-slot {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+}
+.pp-card-colocado {
+  width: 100%;
+}
+.pp-card-cab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.pp-quitar {
+  background: #c62828;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 3px 6px;
+  cursor: pointer;
+  display: flex;
+}
+.pp-pallet-detalle {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+.pp-pallet-detalle th {
+  background: #e0e0e0;
+  padding: 3px 5px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+.pp-pallet-detalle td {
+  padding: 3px 5px;
+  border: 1px solid #ddd;
+  text-align: center;
+  color: #d35400;
+}
+
+@media (max-width: 800px) {
+  .pp-pallets {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pp-ok {
+  text-align: center;
+  color: #2e7d32;
+  font-weight: 600;
+}
+.pp-error {
+  text-align: center;
+  color: #c62828;
+  font-weight: 600;
+}
+
+.pp-topbar {
+  margin-bottom: 10px;
+}
+.pp-volver {
+  background: #455a64;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.pp-volver:hover {
+  background: #263238;
+}
