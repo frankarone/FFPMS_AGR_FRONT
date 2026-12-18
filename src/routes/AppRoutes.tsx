@@ -22,6 +22,9 @@ import AsistenciaInicio from '../pages/asistencia/AsistenciaInicio';
 import VerAsistencia from '../pages/asistencia/VerAsistencia';
 import PlantillaProceso from '../pages/asistencia/PlantillaProceso';
 import AsistenciaAgr from '../pages/asistencia/AsistenciaAgr';
+import AjusteSobrepeso from '../pages/sobrepeso/AjusteSobrepeso';
+import PrePacking from '../pages/prepacking/PrePacking';
+import PrePackingList from '../pages/prepacking/PrePackingList';
 import type { Usuario } from '../types/auth';
 
 interface Props {
@@ -55,6 +58,10 @@ function AppRoutes({ usuario, onLogout }: Props) {
         <Route path="/asistencia/plantilla" element={<PlantillaProceso />} />
         <Route path="/asistencia/marcar" element={<AsistenciaAgr />} />
         <Route path="/asistencia/ver" element={<VerAsistencia />} />
+        <Route path="/sobrepeso" element={<AjusteSobrepeso />} />
+        <Route path="/pre-packing" element={<PrePackingList />} />
+        <Route path="/pre-packing/nuevo" element={<PrePacking />} />
+        <Route path="/pre-packing/editar/:id" element={<PrePacking />} />
       </Route>
     </Routes>
   );

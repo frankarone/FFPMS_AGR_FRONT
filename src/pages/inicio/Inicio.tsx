@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import type { ReactNode } from 'react';
 import { FaChartBar, FaQrcode, FaUsers, FaFileInvoiceDollar, FaClipboardList, FaFilePdf, FaClipboardCheck,
-         FaBriefcase, FaBuilding, FaUserTag, FaFlag, FaGraduationCap, FaUniversity, FaFileExcel, FaUserCheck, FaIndustry, FaLayerGroup} from 'react-icons/fa';
+         FaBriefcase, FaBuilding, FaUserTag, FaFlag, FaGraduationCap, FaUniversity, FaFileExcel, FaUserCheck, 
+         FaIndustry, FaLayerGroup, FaBalanceScale, FaBoxes} from 'react-icons/fa';
 import type { Usuario } from '../../types/auth';
 import './Inicio.css';
 
@@ -22,7 +23,9 @@ const modulos: Modulo[] = [
   { nombre: 'PALLET - QR',        ruta: '/qr',            grupo: 'operaciones', icono: <FaQrcode className="modulo-icono" />,            roles: ['Admin', 'Sistema', 'Paletizado', 'Etiquetas'] },
   { nombre: 'ESTADO DE ORDEN',    ruta: '/estado-orden',  grupo: 'operaciones', icono: <FaFileInvoiceDollar className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Gerencia', 'Planeamiento', 'Contabilidad'] },
   { nombre: 'REGISTRO PERSONAL',  ruta: '/registro',      grupo: 'operaciones', icono: <FaUsers className="modulo-icono" />,             roles: ['Admin', 'Sistema', 'Recursos Humanos', 'Contabilidad'] },
-
+  { nombre: 'AJUSTE DE SOBREPESO', ruta: '/sobrepeso',    grupo: 'operaciones', icono: <FaBalanceScale className="modulo-icono" />,      roles: ['Admin', 'Sistema', 'Planeamiento'] },
+  { nombre: 'PRE-PACKING',        ruta: '/pre-packing',   grupo: 'operaciones', icono: <FaBoxes className="modulo-icono" />,             roles: ['Admin', 'Sistema', 'Planeamiento', 'Proceso'] },
+  
   // --- REPORTES ---
   { nombre: 'REPORTE ORDEN DE COMPRA', ruta: '/reporte-orden',      grupo: 'reportes', icono: <FaFilePdf className="modulo-icono" />,        roles: ['Admin', 'Sistema', 'Gerencia', 'Contabilidad'] },
   { nombre: 'REPORTE VALE CONSUMO',    ruta: '/reporte-vale',       grupo: 'reportes', icono: <FaClipboardCheck className="modulo-icono" />, roles: ['Admin', 'Sistema', 'Almacen', 'Gerencia', 'Contabilidad'] },
